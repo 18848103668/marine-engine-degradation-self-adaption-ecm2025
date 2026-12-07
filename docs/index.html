@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intelligent self-adaption of marine engine degradation based on a digital-twin model | Research Overview</title>
+  <meta name="description" content="Methodological overview of the three-step DTM-NSGA adaptive Digital Twin framework (RSM-RBF surrogate + NSGA-III multi-objective inverse identification) for marine diesel engine degradation assessment published in Energy Conversion and Management (2025).">
+  <meta name="keywords" content="marine diesel engine, digital twin, performance degradation, condition monitoring, response surface methodology, radial basis function, NSGA-III, inverse problem, actuator offset identification">
+
+  <!-- Highwire Press Academic Indexing Tags -->
+  <meta name="citation_title" content="Intelligent self-adaption of marine engine degradation based on a digital-twin model">
+  <meta name="citation_author" content="Liu, Long">
+  <meta name="citation_author" content="Shao, Weiyang">
+  <meta name="citation_author" content="Yan, Yusheng">
+  <meta name="citation_author" content="Liu, Dai">
+  <meta name="citation_author" content="Zhang, Jian">
+  <meta name="citation_publication_date" content="2025/06/13">
+  <meta name="citation_journal_title" content="Energy Conversion and Management">
+  <meta name="citation_volume" content="341">
+  <meta name="citation_firstpage" content="119995">
+  <meta name="citation_doi" content="10.1016/j.enconman.2025.119995">
+  <meta name="citation_public_url" content="https://doi.org/10.1016/j.enconman.2025.119995">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Intelligent self-adaption of marine engine degradation based on a digital-twin model",
+    "identifier": "https://doi.org/10.1016/j.enconman.2025.119995",
+    "sameAs": "https://doi.org/10.1016/j.enconman.2025.119995",
+    "datePublished": "2025-06-13",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Energy Conversion and Management",
+      "issn": "0196-8904"
+    },
+    "author": [
+      {"@type": "Person", "name": "Long Liu", "identifier": "https://orcid.org/0000-0001-7634-0763"},
+      {"@type": "Person", "name": "Weiyang Shao", "identifier": "https://orcid.org/0009-0004-2660-0124"},
+      {"@type": "Person", "name": "Yusheng Yan"},
+      {"@type": "Person", "name": "Dai Liu", "identifier": "https://orcid.org/0000-0001-9306-940X"},
+      {"@type": "Person", "name": "Jian Zhang"}
+    ],
+    "keywords": ["marine diesel engine", "digital twin", "engine degradation", "response surface model", "radial basis function", "NSGA-III", "inverse problem"],
+    "description": "This study establishes a three-step adaptive Digital Twin framework (DTM-NSGA) for continuous degradation assessment and benchmark self-calibration in a four-stroke direct-injection marine diesel engine (280 mm bore, 350 mm stroke). Using 70 Sobol points and 26 V-optimal design points (1,056 evaluations across 25%-100% load), a hierarchical second-order Response Surface Model with a Radial Basis Function kernel (RSM-RBF) maps operating and actuator states to brake power, BSFC, NOx, peak cylinder pressure, and air-fuel ratio (R2 > 0.978, maximum error <= 3.15%). Under 21 single and concurrent degradation cases across fuel injection timing, cyclic fuel mass, and intake valve opening timing, constrained five-objective NSGA-III inverse optimization identifies actuator offsets within 4% error and reconstructs output deviations within 0.9% relative error."
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 920px; margin: 2.5rem auto; padding: 0 1.2rem; line-height: 1.65; color: #1e293b; }
+    h1 { font-size: 1.75rem; color: #0f172a; }
+    h2 { font-size: 1.25rem; color: #1e3a8a; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.35rem; margin-top: 2rem; }
+    .meta { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 1rem 1.25rem; margin: 1.2rem 0; }
+    pre { background: #0f172a; color: #f8fafc; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.88rem; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Intelligent self-adaption of marine engine degradation based on a digital-twin model</h1>
+  <div class="meta">
+    <strong>Authors:</strong> Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu*, Jian Zhang<br>
+    <strong>Journal:</strong> <em>Energy Conversion and Management</em>, Vol. 341, 2025, Article 119995<br>
+    <strong>Official DOI:</strong> <a href="https://doi.org/10.1016/j.enconman.2025.119995">https://doi.org/10.1016/j.enconman.2025.119995</a>
+  </div>
+  <h2>Methodological Summary</h2>
+  <p>During long-term service, wear across marine diesel fuel injectors, fuel pumps, and valvetrain mechanisms causes coupled shifts in injection timing, cyclic fuel delivery, and intake valve timing. We developed a three-step adaptive Digital Twin framework (DTM-NSGA) combining a hierarchical second-order Response Surface Model and Radial Basis Function kernel (RSM-RBF, trained on 70 Sobol + 26 V-optimal conditions across 25%–100% load; <em>R</em><sup>2</sup> &gt; 0.978, forward error &le; 3.15%) with five-objective constrained NSGA-III inverse optimization. Validated across 21 single and concurrent actuator offset scenarios in a Model-in-the-Loop setup using five standard onboard outputs (Brake Power, BSFC, NOx, peak cylinder pressure, and AFR), the method identifies component offsets within 4% error and synchronizes Digital Twin output predictions within 0.9% relative error.</p>
+  <h2>BibTeX</h2>
+  <pre>@article{Liu2025IntelligentSelfAdaption,
+  title   = {Intelligent self-adaption of marine engine degradation based on a digital-twin model},
+  author  = {Liu, Long and Shao, Weiyang and Yan, Yusheng and Liu, Dai and Zhang, Jian},
+  journal = {Energy Conversion and Management},
+  volume  = {341},
+  pages   = {119995},
+  year    = {2025},
+  doi     = {10.1016/j.enconman.2025.119995}
+}</pre>
+</body>
+</html>
