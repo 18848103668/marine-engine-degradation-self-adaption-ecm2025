@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If this research overview or methodology is relevant to your work, please cite the official journal article below."
+title: "Intelligent self-adaption of marine engine degradation based on a digital-twin model (Research Overview)"
+type: dataset
+authors:
+  - family-names: "Liu"
+    given-names: "Long"
+    orcid: "https://orcid.org/0000-0001-7634-0763"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Shao"
+    given-names: "Weiyang"
+    orcid: "https://orcid.org/0009-0004-2660-0124"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Yan"
+    given-names: "Yusheng"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Liu"
+    given-names: "Dai"
+    orcid: "https://orcid.org/0000-0001-9306-940X"
+    affiliation: "Harbin Engineering University"
+  - family-names: "Zhang"
+    given-names: "Jian"
+    affiliation: "Shanghai Marine Diesel Engine Research Institute"
+preferred-citation:
+  type: article
+  title: "Intelligent self-adaption of marine engine degradation based on a digital-twin model"
+  authors:
+    - family-names: "Liu"
+      given-names: "Long"
+      orcid: "https://orcid.org/0000-0001-7634-0763"
+    - family-names: "Shao"
+      given-names: "Weiyang"
+      orcid: "https://orcid.org/0009-0004-2660-0124"
+    - family-names: "Yan"
+      given-names: "Yusheng"
+    - family-names: "Liu"
+      given-names: "Dai"
+      orcid: "https://orcid.org/0000-0001-9306-940X"
+    - family-names: "Zhang"
+      given-names: "Jian"
+  journal: "Energy Conversion and Management"
+  volume: 341
+  start: 119995
+  year: 2025
+  month: 6
+  doi: "10.1016/j.enconman.2025.119995"
+  url: "https://doi.org/10.1016/j.enconman.2025.119995"
