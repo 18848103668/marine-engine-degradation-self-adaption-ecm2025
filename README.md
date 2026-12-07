@@ -5,7 +5,8 @@
 
 **Authors:** Long Liu, Weiyang Shao, Yusheng Yan, Dai Liu\*, Jian Zhang  
 **Journal:** *Energy Conversion and Management*, Vol. 341, 2025, Article 119995  
-**DOI:** https://doi.org/10.1016/j.enconman.2025.119995
+**DOI:** https://doi.org/10.1016/j.enconman.2025.119995  
+**Open Access Technical Note (Zenodo):** https://zenodo.org/records/24922925 (DOI: https://doi.org/10.5281/zenodo.24922925)
 
 ![Framework Overview](assets/framework_overview.svg)
 
