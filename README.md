@@ -10,6 +10,8 @@
 
 ![Framework Overview](assets/framework_overview.svg)
 
+[Weiyang Shao’s publications](https://weiyang-shao.github.io/) · [Study details](https://weiyang-shao.github.io/papers/adaptive-twin.html) · [中文解读](https://weiyang-shao.github.io/papers/adaptive-twin.zh.html)
+
 ## Overview
 
 During long-term shipboard operation, marine four-stroke diesel engines undergo gradual mechanical wear in fuel injector orifices, high-pressure fuel supply components, and valvetrain mechanisms. These wear processes introduce unmeasured internal offsets in fuel injection timing, cyclic fuel delivery, and intake valve opening timing, which alter air-fuel mixing and increase fuel consumption and exhaust emissions. Because direct physical inspection requires vessel docking and component disassembly, and because degraded bench datasets on large-bore marine engines are too scarce to train purely supervised classifiers, continuous degradation quantification from standard shipboard sensors remains difficult.
@@ -26,7 +28,7 @@ Second, 21 single-channel and multi-channel actuator degradation cases (modes A1
 
 ## Related Publications
 
-1. W. Shao, L. Liu, Q. Xia, Y. Li, D. Liu\*, "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins," *International Journal of Engine Research*, vol. 27, no. 3, pp. 323-336, 2025. https://doi.org/10.1177/14680874251364576
+1. W. Shao, L. Liu, Q. Xia, Y. Li, D. Liu\*, "Phenomenological combustion modeling with swirl effects of a two-stroke marine engine for digital twins," *International Journal of Engine Research*, vol. 27, no. 3, pp. 323-336, 2026. https://doi.org/10.1177/14680874251364576
 2. L. Liu, W. Shao, Y. Yan, D. Liu\*, J. Zhang, "Intelligent self-adaption of marine engine degradation based on a digital-twin model," *Energy Conversion and Management*, vol. 341, p. 119995, 2025. https://doi.org/10.1016/j.enconman.2025.119995
 3. W. Shao, L. Liu, X. Qu, G. Shen, Y. Meng, D. Liu\*, "Physics-informed hybrid Digital Twin for decoupling multi-source degradation in marine propulsion systems," *Energy Conversion and Management*, vol. 363, p. 121589, 2026. https://doi.org/10.1016/j.enconman.2026.121589
 
